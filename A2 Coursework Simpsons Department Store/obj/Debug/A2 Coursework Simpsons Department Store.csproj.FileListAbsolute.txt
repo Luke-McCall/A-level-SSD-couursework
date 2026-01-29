@@ -1,0 +1,24 @@
+C:\Users\lukem\source\repos\A2 Coursework Simpsons Department Store\bin\Debug\A2 Coursework Simpsons Department Store.exe.config
+C:\Users\lukem\source\repos\A2 Coursework Simpsons Department Store\bin\Debug\A2 Coursework Simpsons Department Store.exe
+C:\Users\lukem\source\repos\A2 Coursework Simpsons Department Store\bin\Debug\A2 Coursework Simpsons Department Store.pdb
+C:\Users\lukem\source\repos\A2 Coursework Simpsons Department Store\obj\Debug\A2 Coursework Simpsons Department Store.csproj.AssemblyReference.cache
+C:\Users\lukem\source\repos\A2 Coursework Simpsons Department Store\obj\Debug\A2_Coursework_Simpsons_Department_Store.SplashScreen.resources
+C:\Users\lukem\source\repos\A2 Coursework Simpsons Department Store\obj\Debug\A2_Coursework_Simpsons_Department_Store.Properties.Resources.resources
+C:\Users\lukem\source\repos\A2 Coursework Simpsons Department Store\obj\Debug\A2 Coursework Simpsons Department Store.csproj.GenerateResource.cache
+C:\Users\lukem\source\repos\A2 Coursework Simpsons Department Store\obj\Debug\A2 Coursework Simpsons Department Store.csproj.CoreCompileInputs.cache
+C:\Users\lukem\source\repos\A2 Coursework Simpsons Department Store\obj\Debug\A2 Coursework Simpsons Department Store.exe
+C:\Users\lukem\source\repos\A2 Coursework Simpsons Department Store\obj\Debug\A2 Coursework Simpsons Department Store.pdb
+C:\Users\lukem\source\repos\A2 Coursework Simpsons Department Store\obj\Debug\A2_Coursework_Simpsons_Department_Store.LoginScreen.resources
+C:\Visual Studio Projects\A2 Coursework Simpsons Department Store\obj\Debug\A2 Coursework Simpsons Department Store.csproj.AssemblyReference.cache
+C:\Visual Studio Projects\A2 Coursework Simpsons Department Store\obj\Debug\A2 Coursework Simpsons Department Store.exe
+C:\Visual Studio Projects\A2 Coursework Simpsons Department Store\obj\Debug\A2 Coursework Simpsons Department Store.pdb
+C:\Visual Studio Projects\A2 Coursework Simpsons Department Store\bin\Debug\A2 Coursework Simpsons Department Store.exe.config
+C:\Visual Studio Projects\A2 Coursework Simpsons Department Store\bin\Debug\A2 Coursework Simpsons Department Store.exe
+C:\Visual Studio Projects\A2 Coursework Simpsons Department Store\bin\Debug\A2 Coursework Simpsons Department Store.pdb
+C:\Visual Studio Projects\A2 Coursework Simpsons Department Store\obj\Debug\A2_Coursework_Simpsons_Department_Store.LoginScreen.resources
+C:\Visual Studio Projects\A2 Coursework Simpsons Department Store\obj\Debug\A2_Coursework_Simpsons_Department_Store.Select_Screen.resources
+C:\Visual Studio Projects\A2 Coursework Simpsons Department Store\obj\Debug\A2_Coursework_Simpsons_Department_Store.SplashScreen.resources
+C:\Visual Studio Projects\A2 Coursework Simpsons Department Store\obj\Debug\A2_Coursework_Simpsons_Department_Store.Properties.Resources.resources
+C:\Visual Studio Projects\A2 Coursework Simpsons Department Store\obj\Debug\A2 Coursework Simpsons Department Store.csproj.GenerateResource.cache
+C:\Visual Studio Projects\A2 Coursework Simpsons Department Store\obj\Debug\A2 Coursework Simpsons Department Store.csproj.CoreCompileInputs.cache
+C:\Visual Studio Projects\A2 Coursework Simpsons Department Store\obj\Debug\A2 Coursework Simpsons Department Store.exe.config
